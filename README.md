@@ -32,7 +32,7 @@ The emphasis of this project is on writing **correct, efficient, and well-struct
 ---
 
 ## 📁 Repository Structure
-advent-of-code-2025/
+advent-of-code-2025-solutions/
 
 ├── day01/
 
